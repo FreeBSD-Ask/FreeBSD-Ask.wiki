@@ -35,4 +35,4 @@
 
 　　对于编写时长问题，理论上会一直持续下去，跟随每个 FreeBSD 大版本迭代。本项目开始于 2021 年 11 月。
 
-　　对于非中文用户，十分抱歉，本项目暂不考虑多语言化，可自行翻译（For non-Chinese users, I am very sorry, this project does not consider i18n for now, you can translate it by yourself）。
+　　对于非中文用户，十分抱歉，本项目暂不考虑多语言化，可自行翻译（For non-Chinese users, I am very sorry, this project does not consider i18n now, you can translate it by yourself）。
