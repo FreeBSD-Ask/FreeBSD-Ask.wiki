@@ -7,7 +7,7 @@
 
 3、Github 编辑者不应改变目录结构，会导致 Gitbook 同步失效。如有需要请联系 ykla。
 
-4、使用大型软件（如IDE JAVA）时，请注明软件版本号。
+4、使用大型软件（如IDE、JAVA）时，请注明软件版本号。
 
 5、请加 QQ 群 731675387 或 Telegram 群 https://t.me/freebsdba
 
@@ -22,3 +22,5 @@
 　　安装软件时，尽量给出 pkg 或 ports 两种方法。
 
 　　本项目采用 BSD-3-Clause 授权许可，请注意版权问题。
+
+　　编辑时尽量以 FreeBSD release 13.0 为基准，避免出现 pkg_add 此类过时东西。如实必要，必须予以注明版本。
