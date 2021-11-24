@@ -36,3 +36,5 @@
 　　对于编写时长问题，理论上会一直持续下去，跟随每个 FreeBSD 大版本迭代。本项目开始于 2021 年 11 月。
 
 　　对于非中文用户，十分抱歉，本项目暂不考虑多语言化，可自行翻译（For non-Chinese users, I am very sorry, this project does not consider i18n now, you can translate it by yourself）。
+
+　　由于种种原因，无法立即验证所写内容是否正确无误时，请编辑者打上“警告：以下内容为理论，未经实际测试，仅供参考，如果可以使用请提交 issue 以移除本标签。”标签以作区分。
