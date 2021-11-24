@@ -9,7 +9,7 @@
 
 4、使用大型软件（如IDE、JAVA）时，请注明软件版本号。
 
-5、请加 QQ 群 731675387 或 Telegram 群 https://t.me/freebsdba
+5、请加 QQ 群 731675387 或 [Telegram 群](https://t.me/freebsdba)
 
 * 详细说明
 
