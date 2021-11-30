@@ -41,7 +41,7 @@
 
 　　图片不要用外链，以防失效。而应该一律放到 .gitbook/assets 文件夹下面。
 
-　　如果您是第一次参与本项目，请先将自己加入[贡献者名单](https://github.com/FreeBSD-Ask/FreeBSD-Ask/blob/main/di-yi-zhang-zou-jin-freebsd/di-jiu-jie-can-kao-zi-liao-yu-gong-xian-zhe-ming-dan.md)
+　　如果您是第一次参与本项目，请先将自己加入[贡献者名单](https://github.com/FreeBSD-Ask/FreeBSD-Ask/blob/main/di-yi-zhang-zou-jin-freebsd/di-jiu-jie-can-kao-zi-liao-yu-gong-xian-zhe-ming-dan.md)。
 
 　　中英文混杂，英文前后请加空格，# $ 后边也请加上空格。
 
