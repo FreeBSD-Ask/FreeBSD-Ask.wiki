@@ -10,7 +10,7 @@
 
 4. 使用大型软件（如IDE、JAVA）时，请注明软件版本号。
 
-5. 请加 QQ 群 731675387 或 [Telegram 群](https://t.me/freebsdba)
+5. 请加 QQ 群 731675387 或 [Telegram 群](https://t.me/freebsdba)。
 
 # 详细说明
 
@@ -32,7 +32,7 @@
 
 客观看待其他操作系统与 FreeBSD 的关系，不应该存在莫名的敌视行为。另外 FreeBSD 并非 UNIX 系统，这一点要特别注意。
 
-为了方便沟通，长期编写者应该加入　https://github.com/FreeBSD-Ask  团队以及 QQ 或 TG 群组（见基本原则第 5 条）。
+为了方便沟通，长期编写者应该加入 <https://github.com/FreeBSD-Ask> 团队以及 QQ 或 TG 群组（见基本原则第 5 条）。
 
 对于编写时长问题，理论上会一直持续下去，跟随每个 FreeBSD 大版本迭代。本项目开始于 2021 年 11 月。
 
