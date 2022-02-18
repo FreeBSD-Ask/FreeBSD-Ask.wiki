@@ -39,3 +39,7 @@
 对于非中文用户，十分抱歉，本项目暂不考虑多语言化，可自行翻译（For non-Chinese users, I am very sorry, this project does not consider i18n now, you can translate it by yourself）。
 
 由于种种原因，无法立即验证所写内容是否正确无误时，请编辑者打上“警告：以下内容为理论，未经实际测试，仅供参考，如果可以使用请提交 issue 以移除本标签。”标签以作区分。
+
+如果您是第一次参与本项目，请先将自己加入[贡献者名单](https://github.com/FreeBSD-Ask/FreeBSD-Ask/blob/main/di-yi-zhang-zou-jin-freebsd/di-jiu-jie-can-kao-zi-liao-yu-gong-xian-zhe-ming-dan.md)。
+
+不应该对文学故事章节进行除错字排版以外的删减。
