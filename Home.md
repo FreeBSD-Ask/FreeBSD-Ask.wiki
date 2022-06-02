@@ -43,3 +43,5 @@
 如果您是第一次参与本项目，请先将自己加入[贡献者名单](https://github.com/FreeBSD-Ask/FreeBSD-Ask/blob/main/di-yi-zhang-zou-jin-freebsd/di-jiu-jie-can-kao-zi-liao-yu-gong-xian-zhe-ming-dan.md)。
 
 不应该对文学故事章节进行除错字排版以外的删减。
+
+请勿使用诸如 gitee 等境内无法确保信息安全与数据稳定的平台。
