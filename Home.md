@@ -10,7 +10,7 @@
 
 4. 使用大型软件（如IDE、JAVA）时，请注明软件版本号。
 
-5. 请加 QQ 群 319271312 或 [Telegram 群](https://t.me/FreeBSD_MFGA)。
+5. 请加 QQ 群 787969044 或 [Telegram 群](https://t.me/FreeBSD_MFGA)。
 
 # 详细说明
 
@@ -39,8 +39,6 @@
 对于非中文用户，参见 <https://github.com/FreeBSD-MFGA>
 
 由于种种原因，无法立即验证所写内容是否正确无误时，请编辑者打上“警告：以下内容为理论，未经实际测试，仅供参考，如果可以使用请提交 issue 以移除本标签。”标签以作区分。
-
-如果您是第一次参与本项目，请先将自己加入[贡献者名单](https://github.com/FreeBSD-Ask/FreeBSD-Ask/blob/main/di-yi-zhang-zou-jin-freebsd/di-jiu-jie-can-kao-zi-liao-yu-gong-xian-zhe-ming-dan.md)。
 
 不应该对文学故事章节进行除错字排版以外的删减。
 
