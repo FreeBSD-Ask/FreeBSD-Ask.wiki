@@ -43,3 +43,5 @@
 不应该对文学故事章节进行除错字排版以外的删减。
 
 请勿使用诸如 gitee 等境内无法确保信息安全与数据稳定的平台。
+
+**重要：** 新建章节建议发 issue 让 ykla 来操作，自己操作时，请注意写入目录到 <https://github.com/FreeBSD-Ask/FreeBSD-Ask/blob/main/SUMMARY.md> 及 <https://github.com/FreeBSD-Ask/FreeBSD-Ask-Next/blob/main/docs/.vuepress/configs/sidebar.ts> ，否则不会生效。
